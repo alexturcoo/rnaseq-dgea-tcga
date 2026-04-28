@@ -1,0 +1,5 @@
+sample,fastq_1,fastq_2,strandedness,seq_platform
+CONTROL_REP1,/absolute/path/CONTROL_REP1_R1.fastq.gz,/absolute/path/CONTROL_REP1_R2.fastq.gz,auto,ILLUMINA
+CONTROL_REP2,/absolute/path/CONTROL_REP2_R1.fastq.gz,/absolute/path/CONTROL_REP2_R2.fastq.gz,auto,ILLUMINA
+TREATMENT_REP1,/absolute/path/TREATMENT_REP1_R1.fastq.gz,/absolute/path/TREATMENT_REP1_R2.fastq.gz,auto,ILLUMINA
+TREATMENT_REP2,/absolute/path/TREATMENT_REP2_R1.fastq.gz,/absolute/path/TREATMENT_REP2_R2.fastq.gz,auto,ILLUMINA

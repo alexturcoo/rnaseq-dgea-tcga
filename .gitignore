@@ -1,0 +1,12 @@
+.DS_Store
+
+# Nextflow runtime/cache output
+.nextflow/
+.nextflow.log*
+work/
+results/
+
+# R session artifacts
+.RData
+.Rhistory
+.Rproj.user/

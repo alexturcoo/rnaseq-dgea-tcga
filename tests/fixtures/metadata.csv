@@ -1,0 +1,7 @@
+sample_id,condition,batch
+control_1,control,A
+control_2,control,A
+control_3,control,B
+treatment_1,treatment,A
+treatment_2,treatment,B
+treatment_3,treatment,B
