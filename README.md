@@ -1,4 +1,4 @@
-# SynLethalSexOmics
+# rnaseq-dgea-tcga
 
 This is a general, reproducible Nextflow RNA-seq workflow for:
 
